@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+  <div id="controls">
+    <button onclick="swipeImage()" class="nxt-btn">Next &#8594</button>
+    
+  </div>
+  <div id="img-container">
+    <img id="main-img" src="https://picsum.photos/id/101/400/300" />
+  </div>
+  <button onclick="addText()" class="text">Add Text</button>
+
+  </div>
+  
+  <div id="text-options">
+    <label>Text: <input type="text" id="text-input"/></label><br/>
+    <label>Color: <input type="color" id="color-input"/></label><br/>
+    <label>Size: <input type="number" id="size-input" min="12" max="48" value="20"/></label><br/>
+    <label>Font: 
+      <select id="font-input">
+        <option value="Arial">Arial</option>
+        <option value="Georgia">Georgia</option>
+        <option value="Courier New">Courier New</option>
+        <option value="Times New Roman">Times New Roman</option>
+      </select>
+    </label>
+    <button onclick="applyTextOptions()">Apply</button>
+    <button onclick="closeTextOptions()">Close</button>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
